@@ -61,6 +61,7 @@ public class Andrei2B extends javax.swing.JFrame {
         jTextField13 = new javax.swing.JTextField();
         jTextField14 = new javax.swing.JTextField();
         jLabel16 = new javax.swing.JLabel();
+        jButton1 = new javax.swing.JButton();
 
         jLabel15.setIcon(new javax.swing.ImageIcon("C:\\Users\\CL1-PC06\\Desktop\\free-registration-forms (1).jpg")); // NOI18N
         jLabel15.setText("jLabel15");
@@ -170,6 +171,9 @@ public class Andrei2B extends javax.swing.JFrame {
         jLabel16.setText("jLabel16");
         getContentPane().add(jLabel16, new org.netbeans.lib.awtextra.AbsoluteConstraints(-40, -10, 1180, 900));
 
+        jButton1.setText("jButton1");
+        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 500, -1, -1));
+
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
@@ -225,6 +229,7 @@ public class Andrei2B extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton jButton1;
     private javax.swing.JCheckBox jCheckBox1;
     private javax.swing.JCheckBox jCheckBox2;
     private javax.swing.JCheckBox jCheckBox3;
